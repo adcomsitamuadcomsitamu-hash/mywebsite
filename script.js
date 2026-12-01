@@ -1,0 +1,86 @@
+
+function welcomeMessage() {
+    alert("Welcome to My Website!");
+}
+
+function addNumbers() {
+
+    let a = Number(document.getElementById("num1").value);
+
+    let b = Number(document.getElementById("num2").value);
+
+    let sum = a + b;
+
+    document.getElementById("result").innerText = "Result: " + sum;
+
+}
+
+function loginUser(event) {
+
+    event.preventDefault();
+
+    let email = document.getElementById("loginEmail").value;
+
+    let password = document.getElementById("loginPassword").value;
+
+    if (email && password) {
+
+        document.getElementById("loginResult").innerText =
+        "Login Form Submitted Successfully!";
+
+    }
+
+}
+ 
+function registerUser(event) {
+
+    event.preventDefault();
+
+    let password = document.getElementById("regPassword").value;
+
+    let confirm = document.getElementById("confirmPassword").value;
+
+    let result = document.getElementById("registerResult");
+
+    if (password.length < 6) {
+
+        result.innerText = "Password must be at least 6 characters!";
+
+        result.style.color = "red";
+
+    } else if (password === confirm) {
+
+        result.innerText = "Registration Successful!";
+
+        result.style.color = "green";
+
+    } else {
+
+        result.innerText = "Passwords do not match!";
+
+        result.style.color = "red";
+
+    }
+
+}
+ {
+
+    event.preventDefault();
+
+    let password = document.getElementById("regPassword").value;
+
+    let confirm = document.getElementById("confirmPassword").value;
+
+    if (password === confirm) {
+
+        document.getElementById("registerResult").innerText =
+        "Registration Successful!";
+
+    } else {
+
+        document.getElementById("registerResult").innerText =
+        "Passwords do not match!";
+
+    }
+
+}
