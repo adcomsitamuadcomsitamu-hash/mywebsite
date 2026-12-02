@@ -288,6 +288,30 @@ button:hover {
     color: #444;
 }
 
+#skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+#skills h2 {
+    width: 100%;
+    text-align: center;
+}
+
+#skills .service-box {
+    display: inline-block;
+    width: 220px;
+    margin: 0;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    text-align: center;
+}
+
 
 .service-card:hover {
     transform: translateY(-10px);
