@@ -249,6 +249,46 @@ button:hover {
     transition: all 0.4s ease;
 }
 
+/* My Skills Section */
+
+#skills {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f0f4ff;
+}
+
+#skills h2 {
+    font-size: 30px;
+    color: #172554;
+    margin-bottom: 25px;
+}
+
+#skills .service-box {
+    display: inline-block;
+    width: 200px;
+    margin: 12px;
+    padding: 25px 15px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+#skills .service-box:hover {
+    transform: translateY(-8px);
+    background: #dbeafe;
+}
+
+#skills h3 {
+    color: #2563eb;
+    font-size: 22px;
+}
+
+#skills p {
+    color: #444;
+}
+
+
 .service-card:hover {
     transform: translateY(-10px);
     box-shadow: 0 10px 20px rgba(0,0,0,0.2);
