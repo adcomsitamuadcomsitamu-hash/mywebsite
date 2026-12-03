@@ -502,3 +502,56 @@ body.dark-mode p {
 body.dark-mode nav {
     background-color: black !important;
 }
+
+/* Complete Dark Mode Fix */
+
+body.dark-mode {
+    background: #121212 !important;
+    color: white !important;
+}
+
+body.dark-mode nav,
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode section,
+body.dark-mode #skills,
+body.dark-mode #projects,
+body.dark-mode #contact,
+body.dark-mode #calculator,
+body.dark-mode #login,
+body.dark-mode #register {
+    background: #1b1b1b !important;
+    color: white !important;
+}
+
+body.dark-mode .service-box,
+body.dark-mode .service-card,
+body.dark-mode .project-card,
+body.dark-mode .contact-form {
+    background: #292929 !important;
+    color: white !important;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode p,
+body.dark-mode label {
+    color: white !important;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+    background: #333 !important;
+    color: white !important;
+    border: 1px solid #777 !important;
+}
+
+body.dark-mode input::placeholder,
+body.dark-mode textarea::placeholder {
+    color: #ccc !important;
+}
+
+body.dark-mode a {
+    color: white !important;
+}
