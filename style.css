@@ -1,4 +1,5 @@
 
+
 body {
     margin: 0;
     font-family: Arial, sans-serif;
@@ -342,6 +343,44 @@ button:hover {
 }
 
 .project-card h3 {
+    color: #2563eb;
+}
+
+/* Projects Section */
+
+#projects {
+    padding: 40px 20px;
+    text-align: center;
+    background: #eaf1ff;
+}
+
+#projects h2 {
+    color: #172554;
+    font-size: 30px;
+}
+
+#projects > p {
+    color: #555;
+}
+
+#projects .project-card {
+    display: inline-block;
+    vertical-align: top;
+    width: 250px;
+    min-height: 130px;
+    margin: 15px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+#projects .project-card:hover {
+    transform: translateY(-8px);
+}
+
+#projects .project-card h3 {
     color: #2563eb;
 }
 
