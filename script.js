@@ -82,7 +82,7 @@ function registerUser(event) {
         "Passwords do not match!";
 
     }
-
+console.log("Dark Mode JavaScript Loaded");
 }
 function toggleTheme() {
     document.body.classList.toggle("dark-mode");
