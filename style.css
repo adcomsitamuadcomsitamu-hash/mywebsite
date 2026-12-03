@@ -452,3 +452,31 @@ button:hover {
 .whatsapp-button:hover {
     background: #128C7E;
 }
+/* Dark Mode */
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode section {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+.dark-mode .service-box,
+.dark-mode .service-card,
+.dark-mode .project-card,
+.dark-mode .contact-form {
+    background-color: #292929;
+    color: white;
+}
+
+.dark-mode nav {
+    background-color: #000000;
+    color: white;
+}
+
+.dark-mode nav a {
+    color: white;
+}
