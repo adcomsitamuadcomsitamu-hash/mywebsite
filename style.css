@@ -312,6 +312,39 @@ button:hover {
     text-align: center;
 }
 
+/* My Projects Design */
+
+#projects {
+    padding: 40px 20px;
+    text-align: center;
+    background: #f0f4ff;
+}
+
+#projects h2 {
+    color: #172554;
+    font-size: 30px;
+}
+
+.project-card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    background: #dbeafe;
+}
+
+.project-card h3 {
+    color: #2563eb;
+}
+
 
 .service-card:hover {
     transform: translateY(-10px);
