@@ -101,3 +101,10 @@ function scrollToTop() {
         behavior: "smooth"
     });
 }
+window.addEventListener("load", function() {
+    let loader = document.getElementById("loader");
+
+    if (loader) {
+        loader.style.display = "none";
+    }
+});
