@@ -95,3 +95,9 @@ function toggleTheme() {
         button.innerHTML = "🌙 Dark Mode";
     }
 }
+function scrollToTop() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+}
