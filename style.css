@@ -555,3 +555,72 @@ body.dark-mode textarea::placeholder {
 body.dark-mode a {
     color: white !important;
 }
+
+/* Mobile Responsive Improvement */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    nav {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        padding: 0;
+    }
+
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header img {
+        width: 90%;
+        max-width: 300px;
+        height: auto;
+    }
+
+    section {
+        margin: 12px;
+        padding: 20px 12px;
+    }
+
+    .service-card,
+    .project-card,
+    #skills .service-box {
+        width: auto;
+        max-width: 100%;
+        margin: 10px auto;
+        box-sizing: border-box;
+    }
+
+    .contact-form {
+        width: 100%;
+        padding: 15px;
+        box-sizing: border-box;
+    }
+
+    #calculator input {
+        width: 90%;
+        box-sizing: border-box;
+    }
+
+    #login,
+    #register {
+        width: auto;
+        margin: 15px;
+        padding: 20px;
+    }
+
+}
