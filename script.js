@@ -108,3 +108,43 @@ window.addEventListener("load", function() {
         loader.style.display = "none";
     }
 });
+
+const typingWords = [
+    "Welcome to My Website",
+    "Professional Web Developer",
+    "Creative IT Engineer"
+];
+
+let wordIndex = 0;
+let charIndex = 0;
+let isDeleting = false;
+
+function typeEffect() {
+    const typingElement = document.getElementById("typingText");
+
+    if (!typingElement) return;
+
+    const currentWord = typingWords[wordIndex];
+
+    if (isDeleting) {
+        charIndex--;
+    } else {
+        charIndex++;
+    }
+
+    typingElement.textContent = currentWord.substring(0, charIndex);
+
+    let speed = isDeleting ? 50 : 100;
+
+    if (!isDeleting && charIndex === currentWord.length) {
+        isDeleting = true;
+        speed = 1500;
+    } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % typingWords.length;
+    }
+
+    setTimeout(typeEffect, speed);
+}
+
+document.addEventListener("DOMContentLoaded", typeEffect);
