@@ -112,3 +112,25 @@ function typeEffect() {
 }
 
 document.addEventListener("DOMContentLoaded", typeEffect);
+
+// Animated Statistics Counter
+const counters = document.querySelectorAll(".counter");
+
+counters.forEach(counter => {
+    const target = Number(counter.getAttribute("data-target"));
+    let count = 0;
+
+    const updateCounter = () => {
+        const increment = Math.ceil(target / 100);
+
+        if (count < target) {
+            count = Math.min(count + increment, target);
+            counter.innerText = count + "+";
+            setTimeout(updateCounter, 30);
+        } else {
+            counter.innerText = target + "+";
+        }
+    };
+
+    updateCounter();
+});
