@@ -723,3 +723,52 @@ header img {
     aspect-ratio: auto !important;
     margin: 20px auto !important;
 }
+
+/* Study Material Design */
+#study-material {
+    text-align: center;
+    padding: 50px 20px;
+    background: #f1f5f9;
+    border-radius: 15px;
+    margin: 20px;
+}
+
+#study-material h2 {
+    font-size: 30px;
+    color: #1e293b;
+}
+
+.study-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.study-card {
+    background: white;
+    width: 230px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.study-card:hover {
+    transform: translateY(-8px);
+}
+
+.study-card h3 {
+    color: #2563eb;
+}
+
+.study-card a {
+    display: inline-block;
+    background: #2563eb;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 8px;
+    text-decoration: none;
+    margin-top: 10px;
+}
