@@ -711,3 +711,15 @@ body.dark-mode a {
     font-size: 16px;
     font-weight: bold;
 }
+
+/* Full Photo Display Fix */
+header img {
+    display: block !important;
+    width: 300px !important;
+    max-width: 90% !important;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+    aspect-ratio: auto !important;
+    margin: 20px auto !important;
+}
